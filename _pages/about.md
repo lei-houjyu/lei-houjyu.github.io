@@ -9,7 +9,7 @@ redirect_from:
 ---
 I am a Research Engineer at [SystemsResearch@Google](https://techsysinfra.google/research/). I earned my PhD from the [Computer Science Department at Columbia University](https://www.cs.columbia.edu/), where I was advised by [Prof. Asaf Cidon](https://www.asafcidon.com/). My research focuses on the intersection of storage and AI systems.
 
-Prior to Columbia, I spent four years at the [Institute of Parallel and Distributed Systems (IPADS)](https://ipads.se.sjtu.edu.cn/) at Shanghai Jiao Tong University, advised by [Prof. Haibo Chen](https://ipads.se.sjtu.edu.cn/pub/members/haibo_chen). My work has been recognized with a Best Paper Award at OSDI and has been integrated into OpenJDK. I currently serve on the Program Committees for NSDI, VLDB, ATC, and FAST.    
+Prior to Columbia, I spent four years at the [Institute of Parallel and Distributed Systems (IPADS)](https://ipads.se.sjtu.edu.cn/) at Shanghai Jiao Tong University, advised by [Prof. Haibo Chen](https://ipads.se.sjtu.edu.cn/pub/members/haibo_chen). My work has been recognized with a Best Paper Award at OSDI, integrated into OpenJDK, and featured in standard textbook. I currently serve on the Program Committees for NSDI, VLDB, ATC, and FAST.    
 
 Education
 ======
@@ -42,7 +42,8 @@ Hongyu Zhu, Ruofan Wu, Yijia Diao, Shanbin Ke, **Haoyu Li**, Chen Zhang, Jilong 
 
 _Platinum: A CPU-Efficient Concurrent Garbage Collector for Tail-Reduction of Interactive Services [[PDF](https://Lei-Houjyu.github.io/files/platinum.pdf)]_  
 Mingyu Wu, Ziming Zhao, Yanfei Yang, **Haoyu Li**, Haibo Chen, Binyu Zang, Haibing Guan, Sanhong Li, Chuansheng Lu, and Tongbao Zhang  
-**USENIX ATC 2020** (18.7%)
+**USENIX ATC 2020** (18.7%)  
+<span class="text-red">**Featured in [the Garbage Collection Handbook (2nd Edition)](https://gchandbook.org/editions.html)**</span>
 
 _ScissorGC: Scalable and Efficient Compaction for Java Full Garbage Collection [[PDF](https://Lei-Houjyu.github.io/files/scissor-gc.pdf)]_  
 **Haoyu Li**, Mingyu Wu, Binyu Zang, and Haibo Chen  
@@ -56,7 +57,8 @@ _Analysis and Optimizations of Java Full Garbage Collection [[PDF](https://Lei-H
 
 _Espresso: Brewing Java For More Non-Volatility with Non-volatile Memory [[PDF](https://Lei-Houjyu.github.io/files/espresso.pdf)]_  
 Mingyu Wu, Ziming Zhao, **Haoyu Li**, Heting Li, Haibo Chen, Binyu Zang, and Haibing Guan  
-**ACM ASPLOS 2018** (18.6%)
+**ACM ASPLOS 2018** (18.6%)  
+<span class="text-red">**Featured in [the Garbage Collection Handbook (2nd Edition)](https://gchandbook.org/editions.html)**</span>
 
 Selected Awards
 ======
